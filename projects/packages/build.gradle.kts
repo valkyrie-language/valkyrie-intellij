@@ -24,7 +24,7 @@ repositories {
 }
 
 dependencies {
-    implementation("com.google.protobuf:protobuf-java:3.25.5")
+    implementation("com.google.protobuf:protobuf-java:4.37.0")
     implementation("com.google.protobuf:protobuf-kotlin:3.25.5")
 
     intellijPlatform {
