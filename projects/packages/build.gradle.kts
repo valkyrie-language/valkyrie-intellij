@@ -25,7 +25,7 @@ repositories {
 
 dependencies {
     implementation("com.google.protobuf:protobuf-java:3.25.5")
-    implementation("com.google.protobuf:protobuf-kotlin:3.25.5")
+    implementation("com.google.protobuf:protobuf-kotlin:4.37.1")
 
     intellijPlatform {
         intellijIdeaUltimate(providers.gradleProperty("platformVersion"))
